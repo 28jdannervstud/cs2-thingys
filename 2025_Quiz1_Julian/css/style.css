@@ -1,0 +1,16 @@
+html{
+  font-size: 100%;
+}
+
+
+body {background-color: lightgreen;}
+p {color: black}
+p {font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+h1 {font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+h2 {font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+h3 {font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;}
+p {font-size:23px;}
+p {line-height:1.75;}
+hr {height:5px;}
+h1 {font-size:2.986rem;}
+h1 {color:blue;}
